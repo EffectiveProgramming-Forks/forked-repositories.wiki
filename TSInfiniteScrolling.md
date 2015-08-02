@@ -1,8 +1,7 @@
 ## Overview
 
-TSInfiniteScrolling recreates the UITableView mechanism.
-
-* Good read.
+* Recreates the UITableView mechanism
+* Good read
 
 ## References
 
